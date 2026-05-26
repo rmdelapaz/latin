@@ -1,26 +1,7 @@
-/* site-nav.js — Injects site header, dark mode toggle, and prev/next nav */
+/* site-nav.js — Injects site header, dark mode toggle, content-wrap, and quiz interactivity.
+   Prev/Next nav and site footer live as static HTML in each lesson (managed by add_footer_nav.py). */
 (function () {
   'use strict';
-
-  /* ---- Lesson order ---- */
-  const lessons = [
-    { file: 'latin_alphabet_pronunciation.html',     title: 'Alphabet & Pronunciation' },
-    { file: 'latin_nouns_cases.html',                 title: 'Nouns & the Case System' },
-    { file: 'latin_first_second_declension.html',     title: 'First & Second Declensions' },
-    { file: 'latin_third_fourth_fifth_declension.html', title: 'Third, Fourth & Fifth Declensions' },
-    { file: 'latin_adjectives.html',                  title: 'Adjectives & Agreement' },
-    { file: 'latin_verbs_present.html',               title: 'Verbs — Present Tense' },
-    { file: 'latin_verbs_past.html',                  title: 'Verbs — Past Tenses' },
-    { file: 'latin_verbs_future_subjunctive.html',    title: 'Verbs — Future & Subjunctive' },
-    { file: 'latin_pronouns_prepositions.html',       title: 'Pronouns & Prepositions' },
-    { file: 'latin_sentence_structure.html',          title: 'Sentence Structure & Word Order' },
-    { file: 'latin_numbers_time_calendar.html',       title: 'Numbers, Time & Calendar' },
-    { file: 'latin_daily_life_rome.html',             title: 'Daily Life in Rome' },
-    { file: 'latin_law_science_medicine.html',        title: 'Latin in Law, Science & Medicine' },
-    { file: 'latin_religion_philosophy.html',         title: 'Latin in Religion & Philosophy' },
-    { file: 'latin_reading_real_latin.html',          title: 'Reading Real Latin' },
-    { file: 'latin_legacy_modern.html',               title: "Latin's Legacy & Modern Usage" },
-  ];
 
   /* ---- Dark mode ---- */
   const saved = localStorage.getItem('theme');
@@ -76,35 +57,8 @@
     document.body.appendChild(wrap);
   }
 
-  /* ---- Prev / Next nav (lesson pages only) ---- */
-  if (!isIndex) {
-    const currentFile = location.pathname.split('/').pop();
-    const idx = lessons.findIndex(l => l.file === currentFile);
-
-    if (idx !== -1) {
-      const nav = document.createElement('nav');
-      nav.className = 'lesson-nav';
-
-      if (idx > 0) {
-        const prev = lessons[idx - 1];
-        nav.innerHTML += `<a href="${prev.file}">← ${prev.title}</a>`;
-      } else {
-        nav.innerHTML += '<span class="spacer"></span>';
-      }
-
-      nav.innerHTML += `<a href="/index.html" style="background:var(--card-bg);color:var(--primary-color);border:1px solid var(--border-color);">All Lessons</a>`;
-
-      if (idx < lessons.length - 1) {
-        const next = lessons[idx + 1];
-        nav.innerHTML += `<a href="${next.file}">${next.title} →</a>`;
-      } else {
-        nav.innerHTML += '<span class="spacer"></span>';
-      }
-
-      const wrap = document.querySelector('.content-wrap') || document.body;
-      wrap.appendChild(nav);
-    }
-  }
+  /* ---- Prev/Next nav and site footer are now static in each lesson's HTML
+         (managed by add_footer_nav.py). Do not inject them here. ---- */
 
   /* ---- Quiz interactivity ---- */
   document.querySelectorAll('.quiz-question').forEach(q => {
@@ -123,13 +77,4 @@
       });
     });
   });
-
-  /* ---- Site footer ---- */
-  const footer = document.createElement('footer');
-  footer.className = 'site-footer';
-  footer.innerHTML = `
-    <p>© ${new Date().getFullYear()} <a href="https://rays-home.netlify.app/" target="_blank" rel="noopener">Ray's House of Fun</a> · 
-    <a href="https://rays-home.netlify.app/contact" target="_blank" rel="noopener">Contact</a></p>
-  `;
-  document.body.appendChild(footer);
 })();

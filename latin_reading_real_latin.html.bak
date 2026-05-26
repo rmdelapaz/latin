@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reading Real Latin - Latin Course</title>
+    <link rel="stylesheet" href="/styles/main.css">
+    <link rel="icon" href="/favicon.png">
+</head>
+<body>
+
+<h1>🏛️ Lesson 15: Reading Real Latin</h1>
+
+<div class="card card-info">
+    <h4>🎯 What You'll Learn</h4>
+    <p>Put everything together by reading authentic Latin texts — from simple inscriptions and proverbs to excerpts from Caesar, Cicero, Virgil, and Catullus. Learn strategies for approaching real Latin with confidence.</p>
+    <p><strong>Estimated Time:</strong> 45–55 minutes</p>
+</div>
+
+<h2>📖 Starting Simple: Inscriptions & Proverbs</h2>
+
+<p>Roman inscriptions were everywhere — on buildings, tombs, milestones, and coins. They use abbreviated, formulaic Latin that's perfect for beginners.</p>
+
+<h3>Common Inscriptional Abbreviations</h3>
+
+<div class="table-wrap">
+<table>
+    <tr><th>Abbreviation</th><th>Full Latin</th><th>Meaning</th></tr>
+    <tr><td><strong>SPQR</strong></td><td><em>Senatus Populusque Romanus</em></td><td>The Senate and People of Rome</td></tr>
+    <tr><td><strong>IMP</strong></td><td><em>Imperator</em></td><td>Commander / Emperor</td></tr>
+    <tr><td><strong>COS</strong></td><td><em>Consul</em></td><td>Consul (highest elected office)</td></tr>
+    <tr><td><strong>F</strong></td><td><em>Filius</em></td><td>Son (of)</td></tr>
+    <tr><td><strong>D.M.</strong></td><td><em>Dis Manibus</em></td><td>"To the spirits of the dead" (on tombstones)</td></tr>
+    <tr><td><strong>H.S.E.</strong></td><td><em>Hic situs est</em></td><td>"Here lies…" (burial inscription)</td></tr>
+    <tr><td><strong>V.S.L.M.</strong></td><td><em>Votum solvit libens merito</em></td><td>"Fulfilled a vow willingly and deservedly" (on altars)</td></tr>
+    <tr><td><strong>R.I.P.</strong></td><td><em>Requiescat in pace</em></td><td>"May he/she rest in peace"</td></tr>
+</table>
+</div>
+
+<div class="card card-classical">
+    <h4>🏛️ SPQR — Still Visible Today</h4>
+    <p>The abbreviation SPQR appears on manhole covers, public buildings, and municipal property throughout modern Rome. It's been in continuous use for over 2,000 years — perhaps the longest-running "brand" in human history.</p>
+</div>
+
+<h3>Latin Proverbs</h3>
+
+<p>Proverbs use simple grammar and carry timeless wisdom. Try translating before peeking:</p>
+
+<div class="table-wrap">
+<table>
+    <tr><th>Latin</th><th>Literal Translation</th><th>English Equivalent</th></tr>
+    <tr><td><em>Fortūna fortēs iuvat.</em></td><td>Fortune helps the brave.</td><td>"Fortune favors the bold."</td></tr>
+    <tr><td><em>Festīna lentē.</em></td><td>Hurry slowly.</td><td>"More haste, less speed."</td></tr>
+    <tr><td><em>Nōn scholae sed vītae discimus.</em></td><td>We learn not for school but for life.</td><td>Education serves life, not grades.</td></tr>
+    <tr><td><em>Experientia docet.</em></td><td>Experience teaches.</td><td>"Experience is the best teacher."</td></tr>
+    <tr><td><em>Repetitio est māter studiōrum.</em></td><td>Repetition is the mother of studies.</td><td>"Practice makes perfect."</td></tr>
+    <tr><td><em>Ars longa, vīta brevis.</em></td><td>Art is long, life is short.</td><td>Mastery takes longer than a lifetime.</td></tr>
+    <tr><td><em>Alea iacta est.</em></td><td>The die has been cast.</td><td>The decision is made; no going back.</td></tr>
+    <tr><td><em>In vīnō veritas.</em></td><td>In wine there is truth.</td><td>Alcohol loosens tongues.</td></tr>
+</table>
+</div>
+
+<h2>📖 Reading Caesar: Military Prose</h2>
+
+<p>Caesar's <em>De Bello Gallico</em> ("On the Gallic War") is often the first real Latin text students read. His style is clear, direct, and deliberately simple — he wrote for a broad audience.</p>
+
+<div class="card">
+    <h4>📜 Caesar, <em>De Bello Gallico</em> I.1</h4>
+    <p style="font-size:1.05rem;"><em>Gallia est omnis divīsa in partēs trēs, quārum ūnam incolunt Belgae, aliam Aquītānī, tertiam quī ipsōrum linguā Celtae, nostrā Gallī appellantur.</em></p>
+</div>
+
+<div class="card card-info">
+    <h4>🔑 Breaking It Down</h4>
+    <p><strong>Gallia est omnis divīsa</strong> — All Gaul is divided<br>
+    <strong>in partēs trēs</strong> — into three parts<br>
+    <strong>quārum ūnam incolunt Belgae</strong> — of which the Belgae inhabit one<br>
+    <strong>aliam Aquītānī</strong> — another the Aquitani<br>
+    <strong>tertiam quī … Celtae … Gallī appellantur</strong> — the third [is inhabited by] those who are called Celts in their own language, Gauls in ours.</p>
+</div>
+
+<p>Notice how Caesar uses the <strong>relative pronoun</strong> (<em>quārum</em>), <strong>cardinal numbers</strong> (<em>trēs</em>, <em>ūnam</em>), and <strong>passive voice</strong> (<em>appellantur</em>) — all things you've learned in this course.</p>
+
+<h2>📖 Reading Cicero: Rhetorical Prose</h2>
+
+<p>Cicero's style is more complex — long sentences with nested subordinate clauses. He's the gold standard of Latin prose.</p>
+
+<div class="card">
+    <h4>📜 Cicero, <em>In Catilinam</em> I.1</h4>
+    <p style="font-size:1.05rem;"><em>Quō usque tandem abūtēre, Catilīna, patientiā nostrā?</em></p>
+</div>
+
+<div class="card card-info">
+    <h4>🔑 Breaking It Down</h4>
+    <p><strong>Quō usque</strong> — How far / until when<br>
+    <strong>tandem</strong> — at last / finally (impatient tone)<br>
+    <strong>abūtēre</strong> — will you abuse (future, 2nd person sg.)<br>
+    <strong>Catilīna</strong> — Catiline! (vocative — direct address)<br>
+    <strong>patientiā nostrā</strong> — our patience (ablative — object of <em>abūtor</em>)</p>
+    <p><strong>Full translation:</strong> "How long, Catiline, will you abuse our patience?"</p>
+</div>
+
+<p>This is one of the most famous opening lines in all of Latin literature. Cicero is addressing the senator Catiline before the entire Senate, accusing him of conspiracy. The word order builds from question (<em>quō usque</em>) to target (<em>Catilīna</em>) to accusation (<em>patientiā nostrā</em>).</p>
+
+<h2>📖 Reading Virgil: Epic Poetry</h2>
+
+<p>Virgil's <em>Aeneid</em> is Rome's national epic. Poetry requires different reading skills — meter, word order, and compressed expression.</p>
+
+<div class="card">
+    <h4>📜 Virgil, <em>Aeneid</em> I.1–4</h4>
+    <p style="font-size:1.05rem;"><em>Arma virumque canō, Troiae quī prīmus ab ōrīs<br>
+    Ītaliam, fātō profugus, Lāvīniaque vēnit<br>
+    lītora, multum ille et terrīs iactātus et altō<br>
+    vī superum…</em></p>
+</div>
+
+<div class="card card-info">
+    <h4>🔑 Breaking It Down</h4>
+    <p><strong>Arma virumque canō</strong> — Arms and the man I sing (the subject statement)<br>
+    <strong>Troiae quī prīmus ab ōrīs</strong> — who first from the shores of Troy<br>
+    <strong>Ītaliam … Lāvīniaque … lītora vēnit</strong> — came to Italy and the Lavinian shores<br>
+    <strong>fātō profugus</strong> — an exile by fate<br>
+    <strong>multum ille et terrīs iactātus et altō</strong> — much buffeted both on land and on the deep<br>
+    <strong>vī superum</strong> — by the power of the gods above</p>
+    <p><strong>Prose translation:</strong> "I sing of arms and the man who, exiled by fate, first came from the shores of Troy to Italy and the Lavinian coast — much tossed about on land and sea by the power of the gods…"</p>
+</div>
+
+<div class="card card-warning">
+    <h4>⚠️ Poetry vs. Prose Word Order</h4>
+    <p>Virgil separates <em>Lāvīnia</em> from <em>lītora</em> (Lavinian shores) across a line break. He puts <em>fātō profugus</em> (exile by fate) parenthetically between the main verb and its objects. This is poetic <strong>hyperbaton</strong> — don't expect prose word order in poetry!</p>
+</div>
+
+<h2>📖 Reading Catullus: Personal Poetry</h2>
+
+<div class="card">
+    <h4>📜 Catullus, Carmen 85</h4>
+    <p style="font-size:1.05rem;"><em>Ōdī et amō. Quārē id faciam fortasse requīris.<br>
+    Nesciō, sed fierī sentiō et excrucior.</em></p>
+</div>
+
+<div class="card card-info">
+    <h4>🔑 Breaking It Down</h4>
+    <p><strong>Ōdī et amō</strong> — I hate and I love.<br>
+    <strong>Quārē id faciam fortasse requīris</strong> — Why I do this, perhaps you ask.<br>
+    <strong>Nesciō</strong> — I don't know,<br>
+    <strong>sed fierī sentiō</strong> — but I feel it happening<br>
+    <strong>et excrucior</strong> — and I am tortured.</p>
+    <p><strong>Full translation:</strong> "I hate and I love. Why I do this, perhaps you ask. I don't know, but I feel it happening and I am in agony."</p>
+</div>
+
+<p>Just two lines — one of the most powerful poems in any language. Notice <em>excrucior</em> from <em>crux</em> (cross) — literally "I am being crucified."</p>
+
+<h2>🔑 Reading Strategies</h2>
+
+<div class="card card-info">
+    <h4>📋 Your Latin Reading Toolkit</h4>
+    <ol>
+        <li><strong>Don't translate word-by-word left to right</strong> — Latin isn't English. Read the whole sentence first.</li>
+        <li><strong>Find the main verb</strong> — it anchors the sentence. In prose, it's often at the end.</li>
+        <li><strong>Find the subject</strong> — nominative noun, or implied by the verb ending.</li>
+        <li><strong>Identify subordinate clauses</strong> — they're bounded by conjunctions and relative pronouns.</li>
+        <li><strong>Let the cases guide you</strong> — accusative = direct object, dative = indirect object, ablative = by/with/from.</li>
+        <li><strong>Read aloud</strong> — Latin was written to be heard. Rhythm and sound help comprehension.</li>
+        <li><strong>Accept ambiguity at first</strong> — get the gist, then refine.</li>
+    </ol>
+</div>
+
+<h2>✏️ Practice Exercises</h2>
+
+<div class="card">
+    <h4>Exercise 1: Translate These Proverbs</h4>
+    <ol>
+        <li><em>Tempus fugit.</em></li>
+        <li><em>Veritas lux mea.</em></li>
+        <li><em>Amor vincit omnia.</em></li>
+        <li><em>Per aspera ad astra.</em></li>
+        <li><em>Alea iacta est.</em></li>
+    </ol>
+    <details>
+        <summary>Show Answers</summary>
+        <ol>
+            <li>Time flies.</li>
+            <li>Truth is my light.</li>
+            <li>Love conquers all. (Virgil, <em>Eclogues</em> X.69)</li>
+            <li>Through difficulties to the stars.</li>
+            <li>The die has been cast. (Julius Caesar, crossing the Rubicon)</li>
+        </ol>
+    </details>
+</div>
+
+<div class="card">
+    <h4>Exercise 2: Decode These Inscriptions</h4>
+    <ol>
+        <li>IMP · CAESAR · DIVI · F · AVGVSTVS — COS XIII</li>
+        <li>D · M · MARCVS · AVRELIVS · H · S · E</li>
+    </ol>
+    <details>
+        <summary>Show Answers</summary>
+        <ol>
+            <li><em>Imperator Caesar Divī Fīlius Augustus — Consul XIII</em> = Emperor Caesar Augustus, Son of the Divine (Julius Caesar) — Consul for the 13th time</li>
+            <li><em>Dis Manibus. Marcus Aurelius. Hic Situs Est.</em> = To the spirits of the dead. Marcus Aurelius. Here he lies.</li>
+        </ol>
+    </details>
+</div>
+
+<h2>📝 Quiz: Test Your Knowledge</h2>
+
+<div class="quiz-container">
+    <div class="quiz-question">
+        <p><strong>1.</strong> What does the famous abbreviation SPQR stand for?</p>
+        <div class="quiz-options">
+            <button class="quiz-option" data-correct="true" data-explanation="SPQR = Senatus Populusque Romanus — 'The Senate and People of Rome.' It symbolized the dual sovereignty of the Roman Republic and still appears throughout modern Rome.">Senatus Populusque Romanus — The Senate and People of Rome</button>
+            <button class="quiz-option" data-correct="false" data-hint="This is a common joke answer — the actual meaning is a political formula.">Sunt Porci Qui Regnant — There are pigs who rule</button>
+            <button class="quiz-option" data-correct="false" data-hint="While Rome had many sacred places, SPQR refers to political authority.">Sacra Patria Quiritium Romae — Sacred Fatherland of Roman Citizens</button>
+        </div>
+        <div class="quiz-feedback"></div>
+    </div>
+
+    <div class="quiz-question">
+        <p><strong>2.</strong> What is the first step when reading a complex Latin sentence?</p>
+        <div class="quiz-options">
+            <button class="quiz-option" data-correct="false" data-hint="Left-to-right translation imposes English word order on Latin — it doesn't work.">Translate each word from left to right</button>
+            <button class="quiz-option" data-correct="true" data-explanation="Finding the main verb anchors the entire sentence. From there, you find the subject, identify subordinate clauses, and let the case endings guide meaning.">Find the main verb — it anchors the sentence</button>
+            <button class="quiz-option" data-correct="false" data-hint="While adjectives matter, the verb is the structural backbone of the sentence.">Look up all adjectives first</button>
+        </div>
+        <div class="quiz-feedback"></div>
+    </div>
+
+    <div class="quiz-question">
+        <p><strong>3.</strong> "Arma virumque canō" is the opening of which work?</p>
+        <div class="quiz-options">
+            <button class="quiz-option" data-correct="false" data-hint="Caesar's Gallic War opens with 'Gallia est omnis divisa in partes tres.'">Caesar's De Bello Gallico</button>
+            <button class="quiz-option" data-correct="false" data-hint="Cicero's speeches open with rhetorical questions, not epic declarations.">Cicero's In Catilinam</button>
+            <button class="quiz-option" data-correct="true" data-explanation="'Arma virumque canō' — 'I sing of arms and the man' — opens Virgil's Aeneid, Rome's national epic poem about the Trojan hero Aeneas founding the Roman people.">Virgil's Aeneid</button>
+        </div>
+        <div class="quiz-feedback"></div>
+    </div>
+</div>
+
+<h2>📚 Key Takeaways</h2>
+
+<div class="card card-accent">
+    <h3>📌 Lesson Summary</h3>
+    <p style="color:#fff;">✦ Roman inscriptions use standard abbreviations (SPQR, D.M., H.S.E.) — learn them to read monuments.</p>
+    <p style="color:#fff;">✦ Caesar's prose is clear and direct — the ideal starting point for real Latin reading.</p>
+    <p style="color:#fff;">✦ Cicero's rhetoric uses long, nested sentences — find the main verb first.</p>
+    <p style="color:#fff;">✦ Poetry (Virgil, Catullus) uses free word order for effect — don't expect prose patterns.</p>
+    <p style="color:#fff;">✦ Reading strategy: find verb → find subject → identify clauses → let cases guide you → read aloud.</p>
+</div>
+
+<script src="site-nav.js"></script>
+</body>
+</html>

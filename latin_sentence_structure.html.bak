@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sentence Structure & Word Order - Latin Course</title>
+    <link rel="stylesheet" href="/styles/main.css">
+    <link rel="icon" href="/favicon.png">
+</head>
+<body>
+
+<h1>🏛️ Lesson 10: Sentence Structure & Word Order</h1>
+
+<div class="card card-info">
+    <h4>🎯 What You'll Learn</h4>
+    <p>Understand why Latin word order is flexible, how SOV (Subject–Object–Verb) serves as the default, and how Roman authors rearranged words for emphasis, rhythm, and style. Learn to parse complex sentences with participial phrases and subordinate clauses.</p>
+    <p><strong>Estimated Time:</strong> 40–50 minutes</p>
+</div>
+
+<h2>📖 Why Word Order Is "Free" in Latin</h2>
+
+<p>In English, word order is <strong>everything</strong> — "The dog bit the man" vs. "The man bit the dog" have opposite meanings. In Latin, <strong>case endings</strong> do the heavy lifting. <em>Canis virum momordit</em> and <em>virum canis momordit</em> both mean "The dog bit the man," because <em>virum</em> (accusative) is always the object regardless of its position.</p>
+
+<div class="card card-warning">
+    <h4>⚠️ "Free" Doesn't Mean Random</h4>
+    <p>Latin word order is flexible but not arbitrary. Position carries <strong>emphasis</strong>. Putting a word first or last in a sentence draws attention to it. Roman authors chose word order deliberately for rhetorical effect.</p>
+</div>
+
+<h2>📖 Default Word Order: SOV</h2>
+
+<p>The neutral, unmarked word order in Latin prose is <strong>Subject–Object–Verb</strong> (SOV):</p>
+
+<div class="card">
+    <p style="font-size:1.05rem;"><em><strong>Puella</strong> <strong>librum</strong> <strong>legit.</strong></em><br>
+    (The girl reads the book.)<br>
+    Subject — Object — Verb</p>
+</div>
+
+<p>Key default patterns:</p>
+
+<div class="table-wrap">
+<table>
+    <tr><th>Element</th><th>Default Position</th><th>Example</th></tr>
+    <tr><td>Subject</td><td>Beginning</td><td><em><strong>Caesar</strong> copias dūxit.</em></td></tr>
+    <tr><td>Verb</td><td>End</td><td><em>Caesar copias <strong>dūxit</strong>.</em></td></tr>
+    <tr><td>Direct object</td><td>Before the verb</td><td><em>Caesar <strong>copias</strong> dūxit.</em></td></tr>
+    <tr><td>Adjective</td><td>After its noun (often)</td><td><em>vir <strong>bonus</strong></em></td></tr>
+    <tr><td>Genitive</td><td>After its noun</td><td><em>liber <strong>puerī</strong></em></td></tr>
+    <tr><td>Preposition</td><td>Before its object</td><td><em><strong>in</strong> urbe</em></td></tr>
+</table>
+</div>
+
+<h2>🎭 Emphasis Through Position</h2>
+
+<p>Latin authors deviated from SOV to create emphasis. The two <strong>power positions</strong> in a Latin sentence are:</p>
+
+<div class="table-wrap">
+<table>
+    <tr><th>Position</th><th>Effect</th><th>Example</th></tr>
+    <tr><td><strong>First word</strong></td><td>Topic / emphasis</td><td><em><strong>Magnum</strong> bellum gessit.</em> — A GREAT war he waged.</td></tr>
+    <tr><td><strong>Last word</strong></td><td>Climax / punch</td><td><em>Bellum magnum <strong>gessit</strong>.</em> — He waged a great war (focus on action).</td></tr>
+    <tr><td><strong>Before the verb</strong></td><td>Strong focus</td><td><em>Bellum <strong>magnum</strong> gessit.</em> — The war was GREAT.</td></tr>
+</table>
+</div>
+
+<div class="card card-classical">
+    <h4>🏛️ Classical Style: Hyperbaton</h4>
+    <p><strong>Hyperbaton</strong> is the deliberate separation of words that belong together. Poets and orators loved it: <em>Magnās inter opēs inops</em> — "Among great wealth, poor" (Horace). Separating <em>magnās</em> from <em>opēs</em> forces the reader to hold the meaning in suspense, creating drama.</p>
+</div>
+
+<h2>📖 Subordinate Clauses</h2>
+
+<p>Subordinate clauses in Latin are introduced by conjunctions and often use the <strong>subjunctive</strong> mood. Common patterns:</p>
+
+<div class="table-wrap">
+<table>
+    <tr><th>Type</th><th>Conjunction</th><th>Mood</th><th>Example</th></tr>
+    <tr><td>Purpose</td><td>ut / nē</td><td>Subjunctive</td><td><em>Vēnit <strong>ut</strong> videat.</em> — He comes to see.</td></tr>
+    <tr><td>Result</td><td>ut (after tam, ita, sīc)</td><td>Subjunctive</td><td><em>Tam fortis erat <strong>ut</strong> vinceret.</em> — He was so brave that he won.</td></tr>
+    <tr><td>Cause</td><td>quod, quia, quoniam</td><td>Indicative (usually)</td><td><em>Laetus est <strong>quod</strong> vēnistī.</em> — He's happy because you came.</td></tr>
+    <tr><td>Time</td><td>cum, ubi, postquam</td><td>Varies</td><td><em><strong>Cum</strong> vēnisset, locūtus est.</em> — When he had arrived, he spoke.</td></tr>
+    <tr><td>Condition</td><td>sī / nisi</td><td>Varies</td><td><em><strong>Sī</strong> hōc facis, errās.</em> — If you do this, you err.</td></tr>
+    <tr><td>Relative</td><td>quī, quae, quod</td><td>Varies</td><td><em>Vir <strong>quī</strong> vēnit amīcus est.</em> — The man who came is a friend.</td></tr>
+</table>
+</div>
+
+<h2>📖 Participial Phrases</h2>
+
+<p>Latin uses participles far more than English. They compact what would be a full clause into a concise phrase:</p>
+
+<div class="table-wrap">
+<table>
+    <tr><th>Participle</th><th>Tense/Voice</th><th>Example</th></tr>
+    <tr><td>Present active (-ns, -ntis)</td><td>Ongoing action</td><td><em>puella <strong>cantāns</strong></em> — the girl singing / the girl who is singing</td></tr>
+    <tr><td>Perfect passive (-tus, -ta, -tum)</td><td>Completed, received action</td><td><em>urbs <strong>capta</strong></em> — the captured city / the city having been captured</td></tr>
+    <tr><td>Future active (-tūrus, -a, -um)</td><td>About to act</td><td><em>vir <strong>ventūrus</strong></em> — the man about to come</td></tr>
+</table>
+</div>
+
+<h3>The Ablative Absolute</h3>
+
+<p>A noun + participle in the <strong>ablative case</strong>, grammatically independent of the main clause. It functions like an adverbial clause:</p>
+
+<div class="card">
+    <p style="font-size:1.05rem;"><em><strong>Urbe captā</strong>, mīlitēs discessērunt.</em><br>
+    "The city having been captured, the soldiers departed."<br>
+    (= After/When the city was captured…)</p>
+</div>
+
+<div class="card card-warning">
+    <h4>⚠️ Ablative Absolute Rule</h4>
+    <p>The noun in the ablative absolute must <strong>not</strong> be the subject or object of the main clause. If it is, use a regular participial phrase instead. <em>Urbe captā</em> works because <em>urbs</em> isn't the subject of <em>discessērunt</em>.</p>
+</div>
+
+<h2>📖 Reading Strategy: Parsing Complex Sentences</h2>
+
+<p>When you encounter a long Latin sentence, follow these steps:</p>
+
+<div class="card card-info">
+    <h4>🔑 Parsing Checklist</h4>
+    <ol>
+        <li><strong>Find the main verb</strong> — often at the end of the clause.</li>
+        <li><strong>Find the subject</strong> — nominative noun, or implied from the verb ending.</li>
+        <li><strong>Identify subordinate clauses</strong> — look for conjunctions (ut, cum, quod, sī, quī).</li>
+        <li><strong>Match participles to their nouns</strong> — same gender, number, and case.</li>
+        <li><strong>Identify ablative absolutes</strong> — noun + participle pair in the ablative, detached from the main clause.</li>
+        <li><strong>Resolve the cases</strong> — who's doing what to whom.</li>
+    </ol>
+</div>
+
+<h2>✏️ Practice Exercises</h2>
+
+<div class="card">
+    <h4>Exercise 1: Identify Word Order Effects</h4>
+    <p>What is emphasized in each sentence?</p>
+    <ol>
+        <li><em>Caesar Galliam vīcit.</em> (neutral)</li>
+        <li><em>Galliam Caesar vīcit.</em></li>
+        <li><em>Vīcit Galliam Caesar.</em></li>
+    </ol>
+    <details>
+        <summary>Show Answers</summary>
+        <ol>
+            <li>Neutral SOV — "Caesar conquered Gaul."</li>
+            <li>Gaul is emphasized (first position) — "GAUL — Caesar conquered."</li>
+            <li>The conquering is front-loaded, Caesar at the end — "He conquered Gaul — CAESAR did."</li>
+        </ol>
+    </details>
+</div>
+
+<div class="card">
+    <h4>Exercise 2: Translate the Ablative Absolutes</h4>
+    <ol>
+        <li><em>Hostibus victīs, pāx facta est.</em></li>
+        <li><em>Sole oriente, agricolae labōrant.</em></li>
+        <li><em>Rēge mortuō, bellum ortum est.</em></li>
+    </ol>
+    <details>
+        <summary>Show Answers</summary>
+        <ol>
+            <li>The enemies having been conquered, peace was made. (= After the enemies were conquered…)</li>
+            <li>The sun rising, the farmers work. (= As the sun rises…)</li>
+            <li>The king having died, war arose. (= When the king died…)</li>
+        </ol>
+    </details>
+</div>
+
+<h2>📝 Quiz: Test Your Knowledge</h2>
+
+<div class="quiz-container">
+    <div class="quiz-question">
+        <p><strong>1.</strong> What is the default (neutral) word order in Latin prose?</p>
+        <div class="quiz-options">
+            <button class="quiz-option" data-correct="false" data-hint="SVO is the default for English, not Latin.">Subject–Verb–Object (SVO)</button>
+            <button class="quiz-option" data-correct="true" data-explanation="Latin's default is Subject–Object–Verb (SOV). The verb typically comes at the end of its clause.">Subject–Object–Verb (SOV)</button>
+            <button class="quiz-option" data-correct="false" data-hint="VSO is common in Celtic languages like Irish, not Latin.">Verb–Subject–Object (VSO)</button>
+        </div>
+        <div class="quiz-feedback"></div>
+    </div>
+
+    <div class="quiz-question">
+        <p><strong>2.</strong> What is an ablative absolute?</p>
+        <div class="quiz-options">
+            <button class="quiz-option" data-correct="false" data-hint="That describes a regular adjective modifying a noun in the ablative.">An ablative noun used as a direct object</button>
+            <button class="quiz-option" data-correct="true" data-explanation="An ablative absolute is a noun + participle in the ablative, grammatically independent of the main clause, functioning like an adverbial clause.">A noun + participle in the ablative, independent of the main clause</button>
+            <button class="quiz-option" data-correct="false" data-hint="Preposition + ablative is a prepositional phrase, not an ablative absolute.">A preposition that requires the ablative case</button>
+        </div>
+        <div class="quiz-feedback"></div>
+    </div>
+
+    <div class="quiz-question">
+        <p><strong>3.</strong> In <em>Magnum bellum gessit</em>, what effect does placing "Magnum" first have?</p>
+        <div class="quiz-options">
+            <button class="quiz-option" data-correct="false" data-hint="The word order is a deliberate stylistic choice by the author.">No effect — word order doesn't matter in Latin</button>
+            <button class="quiz-option" data-correct="true" data-explanation="Placing a word at the beginning of the sentence gives it emphasis. 'Magnum' (great) is highlighted — 'A GREAT war he waged.'">It emphasizes 'Magnum' — the greatness of the war</button>
+            <button class="quiz-option" data-correct="false" data-hint="'Magnum' is an adjective modifying 'bellum,' not the subject.">It makes 'Magnum' the subject of the sentence</button>
+        </div>
+        <div class="quiz-feedback"></div>
+    </div>
+</div>
+
+<h2>📚 Key Takeaways</h2>
+
+<div class="card card-accent">
+    <h3>📌 Lesson Summary</h3>
+    <p style="color:#fff;">✦ Latin word order is flexible because case endings show grammatical roles, not position.</p>
+    <p style="color:#fff;">✦ Default = SOV (Subject–Object–Verb), but authors deviate for emphasis.</p>
+    <p style="color:#fff;">✦ First and last positions in a sentence carry the most weight.</p>
+    <p style="color:#fff;">✦ Participles compress clauses: present active (-ns), perfect passive (-tus), future active (-tūrus).</p>
+    <p style="color:#fff;">✦ Ablative absolute = noun + participle in ablative, independent of the main clause.</p>
+</div>
+
+<script src="site-nav.js"></script>
+</body>
+</html>

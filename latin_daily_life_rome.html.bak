@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Life in Rome - Latin Course</title>
+    <link rel="stylesheet" href="/styles/main.css">
+    <link rel="icon" href="/favicon.png">
+</head>
+<body>
+
+<h1>🏛️ Lesson 12: Daily Life in Rome</h1>
+
+<div class="card card-info">
+    <h4>🎯 What You'll Learn</h4>
+    <p>Explore Roman daily life through the language itself — vocabulary for family, home, food, clothing, occupations, and social life. See how Latin words for everyday things survived into English and the Romance languages.</p>
+    <p><strong>Estimated Time:</strong> 35–45 minutes</p>
+</div>
+
+<h2>👨‍👩‍👧‍👦 Familia — Family</h2>
+
+<p>The Roman <em>familia</em> included not just blood relatives but also the entire household — slaves, freedmen, and dependents — all under the authority of the <em>paterfamiliās</em>.</p>
+
+<div class="table-wrap">
+<table>
+    <tr><th>Latin</th><th>Meaning</th><th>English Descendants</th></tr>
+    <tr><td><strong>pater</strong></td><td>father</td><td>paternal, patriarch, patron</td></tr>
+    <tr><td><strong>māter</strong></td><td>mother</td><td>maternal, matriarch, matrix</td></tr>
+    <tr><td><strong>fīlius</strong></td><td>son</td><td>filial, affiliate</td></tr>
+    <tr><td><strong>fīlia</strong></td><td>daughter</td><td>—</td></tr>
+    <tr><td><strong>frāter</strong></td><td>brother</td><td>fraternal, fraternity</td></tr>
+    <tr><td><strong>soror</strong></td><td>sister</td><td>sorority</td></tr>
+    <tr><td><strong>avus</strong></td><td>grandfather</td><td>avuncular (from avunculus, uncle)</td></tr>
+    <tr><td><strong>uxor</strong></td><td>wife</td><td>uxorious (excessively devoted to one's wife)</td></tr>
+    <tr><td><strong>marītus</strong></td><td>husband</td><td>marital</td></tr>
+    <tr><td><strong>infāns</strong></td><td>baby (one who can't speak)</td><td>infant, infantry</td></tr>
+</table>
+</div>
+
+<div class="card card-classical">
+    <h4>🏛️ Patria Potestās</h4>
+    <p>The <em>paterfamiliās</em> held <em>patria potestās</em> — "fatherly power" — over the entire household. In theory, this was absolute legal authority, including over adult sons. In practice, Roman society applied social pressure to keep fathers reasonable. This concept deeply influenced Western legal traditions.</p>
+</div>
+
+<h2>🏠 Domus — The Roman Home</h2>
+
+<div class="table-wrap">
+<table>
+    <tr><th>Latin</th><th>Meaning</th><th>English Descendants</th></tr>
+    <tr><td><strong>domus</strong></td><td>house, home</td><td>domestic, domicile, dome</td></tr>
+    <tr><td><strong>ātrium</strong></td><td>entry hall (open-roofed)</td><td>atrium</td></tr>
+    <tr><td><strong>cubiculum</strong></td><td>bedroom</td><td>cubicle</td></tr>
+    <tr><td><strong>culīna</strong></td><td>kitchen</td><td>culinary</td></tr>
+    <tr><td><strong>hortus</strong></td><td>garden</td><td>horticulture</td></tr>
+    <tr><td><strong>iānua</strong></td><td>door</td><td>janitor (doorkeeper → January)</td></tr>
+    <tr><td><strong>mūrus</strong></td><td>wall</td><td>mural, immure</td></tr>
+    <tr><td><strong>fenestra</strong></td><td>window</td><td>fenestration, defenestration</td></tr>
+    <tr><td><strong>trīclīnium</strong></td><td>dining room (with three couches)</td><td>—</td></tr>
+    <tr><td><strong>īnsula</strong></td><td>apartment block (island)</td><td>insulate, island, peninsula</td></tr>
+</table>
+</div>
+
+<div class="card card-info">
+    <h4>💡 Domus vs. Īnsula</h4>
+    <p>Wealthy Romans lived in a <em>domus</em> — a private house with an atrium and garden. Most city-dwellers lived in an <em>īnsula</em> — multi-story apartment blocks that could be six or seven stories tall, prone to fire and collapse. The word literally means "island" because these buildings were surrounded by streets on all sides.</p>
+</div>
+
+<h2>🍽️ Cibus — Food & Dining</h2>
+
+<div class="table-wrap">
+<table>
+    <tr><th>Latin</th><th>Meaning</th><th>English Descendants</th></tr>
+    <tr><td><strong>pānis</strong></td><td>bread</td><td>pantry, companion ("one who shares bread")</td></tr>
+    <tr><td><strong>vīnum</strong></td><td>wine</td><td>wine, vine, vintage, vinegar</td></tr>
+    <tr><td><strong>aqua</strong></td><td>water</td><td>aquatic, aquarium, aqueduct</td></tr>
+    <tr><td><strong>cāseus</strong></td><td>cheese</td><td>cheese, casein</td></tr>
+    <tr><td><strong>ōvum</strong></td><td>egg</td><td>oval, ovary, ovulation</td></tr>
+    <tr><td><strong>piscis</strong></td><td>fish</td><td>Pisces, piscine</td></tr>
+    <tr><td><strong>carō (carnis)</strong></td><td>meat, flesh</td><td>carnal, carnival, carnivore</td></tr>
+    <tr><td><strong>sal</strong></td><td>salt</td><td>salt, salary, salad, sauce</td></tr>
+    <tr><td><strong>cēna</strong></td><td>dinner (main meal)</td><td>cenacle (dining room)</td></tr>
+    <tr><td><strong>coquere</strong></td><td>to cook</td><td>cook, cuisine, kitchen</td></tr>
+</table>
+</div>
+
+<div class="card card-warning">
+    <h4>⚠️ Salary from Salt?</h4>
+    <p>The common claim that Roman soldiers were "paid in salt" (<em>salārium</em>) is debated by historians. More likely, <em>salārium</em> was an allowance <em>for</em> purchasing salt, which was valuable as a preservative. Either way, <em>sal</em> → <em>salārium</em> → "salary" is a genuine etymological chain.</p>
+</div>
+
+<h3>The Three Meals</h3>
+
+<div class="table-wrap">
+<table>
+    <tr><th>Meal</th><th>Latin</th><th>Time</th><th>Description</th></tr>
+    <tr><td>Breakfast</td><td><strong>ientāculum</strong></td><td>Dawn</td><td>Light — bread, cheese, olives, fruit</td></tr>
+    <tr><td>Lunch</td><td><strong>prandium</strong></td><td>Midday</td><td>Quick — cold meats, bread, vegetables</td></tr>
+    <tr><td>Dinner</td><td><strong>cēna</strong></td><td>Afternoon</td><td>Main event — multiple courses, wine, socializing</td></tr>
+</table>
+</div>
+
+<h2>👗 Vestimenta — Clothing</h2>
+
+<div class="table-wrap">
+<table>
+    <tr><th>Latin</th><th>Meaning</th><th>Who Wore It</th></tr>
+    <tr><td><strong>toga</strong></td><td>formal draped garment</td><td>Male citizens only — symbol of citizenship</td></tr>
+    <tr><td><strong>tunica</strong></td><td>basic knee-length garment</td><td>Everyone — the everyday undergarment</td></tr>
+    <tr><td><strong>stola</strong></td><td>long dress over tunic</td><td>Married Roman women (matrōnae)</td></tr>
+    <tr><td><strong>palla</strong></td><td>wrap/shawl over stola</td><td>Women (outdoor garment)</td></tr>
+    <tr><td><strong>calceus</strong></td><td>shoe</td><td>Citizens (with toga)</td></tr>
+    <tr><td><strong>sandalia</strong></td><td>sandal</td><td>Indoor and casual wear</td></tr>
+</table>
+</div>
+
+<div class="card card-classical">
+    <h4>🏛️ Toga Colors Had Meaning</h4>
+    <p><em>Toga virīlis</em> (plain white) = adult male citizen. <em>Toga praetexta</em> (white with purple border) = magistrates and freeborn boys. <em>Toga candida</em> (bright white) = political candidate (→ "candidate"!). <em>Toga pulla</em> (dark) = mourning.</p>
+</div>
+
+<h2>💼 Occupations</h2>
+
+<div class="table-wrap">
+<table>
+    <tr><th>Latin</th><th>Meaning</th><th>English Descendants</th></tr>
+    <tr><td><strong>agricola</strong></td><td>farmer</td><td>agriculture</td></tr>
+    <tr><td><strong>mercātor</strong></td><td>merchant, trader</td><td>merchant, mercury, commerce</td></tr>
+    <tr><td><strong>medicus</strong></td><td>doctor</td><td>medical, medicine, medic</td></tr>
+    <tr><td><strong>magister</strong></td><td>teacher, master</td><td>master, magistrate, mister</td></tr>
+    <tr><td><strong>mīles (mīlitis)</strong></td><td>soldier</td><td>military, militia, militant</td></tr>
+    <tr><td><strong>nauta</strong></td><td>sailor</td><td>nautical, navigate</td></tr>
+    <tr><td><strong>faber</strong></td><td>craftsman, smith</td><td>fabricate, fabric</td></tr>
+    <tr><td><strong>scrība</strong></td><td>scribe, secretary</td><td>scribe, script, scripture</td></tr>
+    <tr><td><strong>ōrātor</strong></td><td>speaker, orator</td><td>orator, oration</td></tr>
+    <tr><td><strong>senātor</strong></td><td>elder, council member</td><td>senator, senate, senior</td></tr>
+</table>
+</div>
+
+<h2>🏟️ Social Life & Entertainment</h2>
+
+<div class="table-wrap">
+<table>
+    <tr><th>Latin</th><th>Meaning</th><th>English Descendants</th></tr>
+    <tr><td><strong>forum</strong></td><td>public square, marketplace</td><td>forum</td></tr>
+    <tr><td><strong>thermae</strong></td><td>public baths</td><td>thermal, thermometer</td></tr>
+    <tr><td><strong>circus</strong></td><td>chariot racing track</td><td>circus, circle</td></tr>
+    <tr><td><strong>amphitheātrum</strong></td><td>arena for shows (e.g., Colosseum)</td><td>amphitheater</td></tr>
+    <tr><td><strong>lūdus</strong></td><td>game / school</td><td>ludicrous, interlude, prelude</td></tr>
+    <tr><td><strong>theātrum</strong></td><td>theater</td><td>theater, theatrical</td></tr>
+    <tr><td><strong>convīvium</strong></td><td>banquet, dinner party</td><td>convivial</td></tr>
+</table>
+</div>
+
+<div class="card card-info">
+    <h4>💡 The Thermae Were More Than Baths</h4>
+    <p>Roman public baths were massive social complexes with exercise yards (<em>palaestrā</em>), libraries, gardens, and shops. The Baths of Caracalla could hold 1,600 bathers simultaneously. Admission was cheap — even the poor could afford to go regularly.</p>
+</div>
+
+<h2>✏️ Practice Exercises</h2>
+
+<div class="card">
+    <h4>Exercise 1: Etymology Detective</h4>
+    <p>What Latin word is the ancestor of each English word?</p>
+    <ol>
+        <li>domestic → ___</li>
+        <li>culinary → ___</li>
+        <li>fraternity → ___</li>
+        <li>carnivore → ___</li>
+        <li>military → ___</li>
+    </ol>
+    <details>
+        <summary>Show Answers</summary>
+        <ol>
+            <li>domus (house)</li>
+            <li>culīna (kitchen)</li>
+            <li>frāter (brother)</li>
+            <li>carō/carnis (meat, flesh)</li>
+            <li>mīles/mīlitis (soldier)</li>
+        </ol>
+    </details>
+</div>
+
+<div class="card">
+    <h4>Exercise 2: Translate These Sentences</h4>
+    <ol>
+        <li><em>Pater fīliōs in hortō videt.</em></li>
+        <li><em>Māter cēnam in culīnā parat.</em></li>
+        <li><em>Senātōrēs in forō ambulant.</em></li>
+        <li><em>Mīlitēs aquam et pānem habent.</em></li>
+    </ol>
+    <details>
+        <summary>Show Answers</summary>
+        <ol>
+            <li>The father sees the sons in the garden.</li>
+            <li>The mother prepares dinner in the kitchen.</li>
+            <li>The senators walk in the forum.</li>
+            <li>The soldiers have water and bread.</li>
+        </ol>
+    </details>
+</div>
+
+<h2>📝 Quiz: Test Your Knowledge</h2>
+
+<div class="quiz-container">
+    <div class="quiz-question">
+        <p><strong>1.</strong> What is the Latin word for "house/home" that gives us "domestic"?</p>
+        <div class="quiz-options">
+            <button class="quiz-option" data-correct="false" data-hint="'Īnsula' means 'apartment block' — it gives us 'insulate' and 'island.'">īnsula</button>
+            <button class="quiz-option" data-correct="true" data-explanation="'Domus' means house or home. It gives us domestic, domicile, dome, domain, and many more.">domus</button>
+            <button class="quiz-option" data-correct="false" data-hint="'Cubiculum' means 'bedroom' — it gives us 'cubicle.'">cubiculum</button>
+        </div>
+        <div class="quiz-feedback"></div>
+    </div>
+
+    <div class="quiz-question">
+        <p><strong>2.</strong> What was the <em>cēna</em>?</p>
+        <div class="quiz-options">
+            <button class="quiz-option" data-correct="false" data-hint="The light breakfast was called 'ientāculum.'">A light morning breakfast</button>
+            <button class="quiz-option" data-correct="false" data-hint="The quick midday meal was the 'prandium.'">The quick midday lunch</button>
+            <button class="quiz-option" data-correct="true" data-explanation="The 'cēna' was the main meal of the day, served in the afternoon with multiple courses, wine, and socializing. It was the centerpiece of Roman daily life.">The main evening meal — the social highlight of the day</button>
+        </div>
+        <div class="quiz-feedback"></div>
+    </div>
+
+    <div class="quiz-question">
+        <p><strong>3.</strong> What does the English word "candidate" come from?</p>
+        <div class="quiz-options">
+            <button class="quiz-option" data-correct="true" data-explanation="Roman politicians seeking office wore a 'toga candida' — a specially whitened toga — to stand out in crowds. 'Candidus' means 'bright white,' giving us both 'candidate' and 'candid.'">Toga candida — the bright white toga worn by office-seekers</button>
+            <button class="quiz-option" data-correct="false" data-hint="'Candēla' (candle) shares the root 'cand-' (to shine), but 'candidate' comes specifically from the white toga.">Candēla — a candle used in Roman ceremonies</button>
+            <button class="quiz-option" data-correct="false" data-hint="While 'candidus' relates to honesty, the word specifically comes from the white toga of office-seekers.">A Latin word meaning 'honest' or 'open'</button>
+        </div>
+        <div class="quiz-feedback"></div>
+    </div>
+</div>
+
+<h2>📚 Key Takeaways</h2>
+
+<div class="card card-accent">
+    <h3>📌 Lesson Summary</h3>
+    <p style="color:#fff;">✦ <em>Familia</em> included the whole household. The <em>paterfamiliās</em> held legal authority over everyone.</p>
+    <p style="color:#fff;">✦ Romans lived in a <em>domus</em> (private house) or <em>īnsula</em> (apartment block).</p>
+    <p style="color:#fff;">✦ The main meal was <em>cēna</em> (dinner) — a social event with multiple courses.</p>
+    <p style="color:#fff;">✦ The toga was a symbol of citizenship; its color indicated social status.</p>
+    <p style="color:#fff;">✦ Hundreds of everyday English words descend directly from Latin daily-life vocabulary.</p>
+</div>
+
+<script src="site-nav.js"></script>
+</body>
+</html>

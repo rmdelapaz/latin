@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nouns & the Case System - Latin Course</title>
+    <link rel="stylesheet" href="/styles/main.css">
+    <link rel="icon" href="/favicon.png">
+</head>
+<body>
+
+<h1>🏛️ Lesson 2: Nouns & the Case System</h1>
+
+<div class="card card-info">
+    <h4>🎯 What You'll Learn</h4>
+    <p>Understand Latin's six grammatical cases — the system that tells you who does what to whom, making word order nearly irrelevant. Also learn noun gender and the concept of declensions.</p>
+    <p><strong>Estimated Time:</strong> 40–50 minutes</p>
+</div>
+
+<h2>🔑 Why Cases Matter</h2>
+
+<p>In English, word order tells you who does what: "The dog bites the man" vs "The man bites the dog." In Latin, <strong>endings on nouns</strong> do that job instead. The noun's ending changes depending on its role in the sentence — these different forms are called <strong>cases</strong>.</p>
+
+<p>This means <em>Canis virum mordet</em> and <em>Virum canis mordet</em> and <em>Mordet canis virum</em> all mean the same thing: "The dog bites the man." The <strong>-um</strong> ending on <em>virum</em> marks it as the object no matter where it appears.</p>
+
+<h2>📋 The Six Cases</h2>
+
+<div class="table-wrap">
+<table>
+    <tr><th>Case</th><th>Function</th><th>English Equivalent</th><th>Example</th></tr>
+    <tr><td><strong>Nominative</strong></td><td>Subject — who does the action</td><td>"The <u>girl</u> sees."</td><td><em>Puella</em> videt.</td></tr>
+    <tr><td><strong>Genitive</strong></td><td>Possession — "of"</td><td>"The girl<u>'s</u> book" / "book <u>of the girl</u>"</td><td>Liber <em>puellae</em></td></tr>
+    <tr><td><strong>Dative</strong></td><td>Indirect object — "to/for"</td><td>"He gives the book <u>to the girl</u>."</td><td>Librum <em>puellae</em> dat.</td></tr>
+    <tr><td><strong>Accusative</strong></td><td>Direct object — receives the action</td><td>"He sees <u>the girl</u>."</td><td><em>Puellam</em> videt.</td></tr>
+    <tr><td><strong>Ablative</strong></td><td>Means, manner, place — "by/with/from/in"</td><td>"He fights <u>with a sword</u>."</td><td>Gladiō pugnat.</td></tr>
+    <tr><td><strong>Vocative</strong></td><td>Direct address — calling someone</td><td>"<u>O girl!</u>"</td><td>O <em>puella!</em></td></tr>
+</table>
+</div>
+
+<div class="card card-info">
+    <h4>💡 Memory Aid: "Never Give Davus Any Angry Vibes"</h4>
+    <p><strong>N</strong>ominative, <strong>G</strong>enitive, <strong>D</strong>ative, <strong>A</strong>ccusative, <strong>A</strong>blative, <strong>V</strong>ocative — this is the traditional order you'll see in every Latin textbook and grammar chart.</p>
+</div>
+
+<h2>👤 Noun Gender</h2>
+
+<p>Every Latin noun has a fixed <strong>gender</strong>: masculine, feminine, or neuter. Gender affects which adjective forms you use and which endings the noun takes.</p>
+
+<div class="table-wrap">
+<table>
+    <tr><th>Gender</th><th>Tendency</th><th>Examples</th></tr>
+    <tr><td>Masculine (m.)</td><td>Often -us in 2nd declension</td><td><em>servus</em> (slave), <em>amīcus</em> (friend), <em>dominus</em> (master)</td></tr>
+    <tr><td>Feminine (f.)</td><td>Often -a in 1st declension</td><td><em>puella</em> (girl), <em>terra</em> (land), <em>aqua</em> (water)</td></tr>
+    <tr><td>Neuter (n.)</td><td>Often -um in 2nd declension</td><td><em>bellum</em> (war), <em>dōnum</em> (gift), <em>templum</em> (temple)</td></tr>
+</table>
+</div>
+
+<div class="card card-warning">
+    <h4>⚠️ Gender Isn't Always Logical</h4>
+    <p><em>Agricola</em> (farmer) is <strong>masculine</strong> despite ending in -a. <em>Nauta</em> (sailor) is also masculine. Some 3rd declension nouns are unpredictable. You must memorize gender with each new noun — dictionaries list it as m., f., or n.</p>
+</div>
+
+<h2>📚 The Five Declensions</h2>
+
+<p>Latin groups nouns into <strong>five declensions</strong> (patterns of case endings). The declension determines which set of endings a noun uses:</p>
+
+<div class="table-wrap">
+<table>
+    <tr><th>Declension</th><th>Genitive Singular Ending</th><th>Typical Gender</th><th>Example</th></tr>
+    <tr><td>1st</td><td>-ae</td><td>mostly feminine</td><td><em>puella, puellae</em> (girl)</td></tr>
+    <tr><td>2nd</td><td>-ī</td><td>mostly masc/neuter</td><td><em>servus, servī</em> (slave)</td></tr>
+    <tr><td>3rd</td><td>-is</td><td>all genders</td><td><em>rēx, rēgis</em> (king)</td></tr>
+    <tr><td>4th</td><td>-ūs</td><td>mostly masculine</td><td><em>exercitus, exercitūs</em> (army)</td></tr>
+    <tr><td>5th</td><td>-ēī / -eī</td><td>mostly feminine</td><td><em>rēs, reī</em> (thing)</td></tr>
+</table>
+</div>
+
+<div class="card card-success">
+    <h4>✅ Dictionary Entry Format</h4>
+    <p>Latin dictionaries always list two forms: the <strong>nominative singular</strong> and the <strong>genitive singular</strong>. The genitive tells you which declension the noun belongs to. For example: <em>puella, -ae</em> (f.) → 1st declension, feminine. <em>rēx, rēgis</em> (m.) → 3rd declension, masculine. Always learn both forms!</p>
+</div>
+
+<h2>🔍 Cases in Action</h2>
+
+<div class="card">
+    <p style="font-size:1.05rem;"><em>Dominus servō pecūniam dat.</em><br>(The master gives money to the slave.)</p>
+    <p style="font-size:1.05rem;">• <em>Dominus</em> = nominative (subject — the master does the giving)<br>
+    • <em>servō</em> = dative (indirect object — to the slave)<br>
+    • <em>pecūniam</em> = accusative (direct object — what is given)<br>
+    • <em>dat</em> = verb (gives)</p>
+</div>
+
+<div class="card">
+    <p style="font-size:1.05rem;"><em>Fīlia agricolae in vīllā cum amīcīs est.</em><br>(The farmer's daughter is in the villa with friends.)</p>
+    <p style="font-size:1.05rem;">• <em>Fīlia</em> = nominative (subject)<br>
+    • <em>agricolae</em> = genitive (possession — of the farmer)<br>
+    • <em>vīllā</em> = ablative (place — in the villa)<br>
+    • <em>amīcīs</em> = ablative (accompaniment — with friends)</p>
+</div>
+
+<h2>📝 Quiz: Test Your Knowledge</h2>
+
+<div class="quiz-container">
+    <div class="quiz-question">
+        <p><strong>1.</strong> Which case indicates the subject of a sentence?</p>
+        <div class="quiz-options">
+            <button class="quiz-option" data-correct="false" data-hint="The accusative marks the direct object — the receiver of the action.">Accusative</button>
+            <button class="quiz-option" data-correct="true" data-explanation="The nominative case marks the subject — the person or thing performing the action.">Nominative</button>
+            <button class="quiz-option" data-correct="false" data-hint="The genitive shows possession ('of').">Genitive</button>
+        </div>
+        <div class="quiz-feedback"></div>
+    </div>
+
+    <div class="quiz-question">
+        <p><strong>2.</strong> How do you determine which declension a noun belongs to?</p>
+        <div class="quiz-options">
+            <button class="quiz-option" data-correct="false" data-hint="Gender helps, but multiple declensions share the same genders.">By its gender</button>
+            <button class="quiz-option" data-correct="true" data-explanation="The genitive singular ending identifies the declension: -ae = 1st, -ī = 2nd, -is = 3rd, -ūs = 4th, -ēī = 5th. That's why dictionaries always list it.">By its genitive singular ending</button>
+            <button class="quiz-option" data-correct="false" data-hint="The nominative can be deceiving — 'agricola' looks 1st declension feminine but is masculine.">By its nominative ending</button>
+        </div>
+        <div class="quiz-feedback"></div>
+    </div>
+
+    <div class="quiz-question">
+        <p><strong>3.</strong> In "Dominus servō librum dat," what case is "servō"?</p>
+        <div class="quiz-options">
+            <button class="quiz-option" data-correct="false" data-hint="Ablative often means 'by/with/from' — here the slave is receiving something.">Ablative</button>
+            <button class="quiz-option" data-correct="false" data-hint="Accusative is the direct object. The book (librum) is the direct object here.">Accusative</button>
+            <button class="quiz-option" data-correct="true" data-explanation="'Servō' is dative — the indirect object. The master gives a book TO the slave. Dative = 'to/for' someone.">Dative</button>
+        </div>
+        <div class="quiz-feedback"></div>
+    </div>
+</div>
+
+<h2>📚 Key Takeaways</h2>
+
+<div class="card card-accent">
+    <h3>📌 Lesson Summary</h3>
+    <p style="color:#fff;">✦ Latin uses 6 cases (noun endings) instead of word order to show grammatical function.</p>
+    <p style="color:#fff;">✦ Nominative = subject, Genitive = "of", Dative = "to/for", Accusative = direct object, Ablative = "by/with/from/in", Vocative = direct address.</p>
+    <p style="color:#fff;">✦ Every noun has a fixed gender (m., f., n.) that must be memorized.</p>
+    <p style="color:#fff;">✦ Five declensions, identified by the genitive singular ending: -ae, -ī, -is, -ūs, -ēī.</p>
+    <p style="color:#fff;">✦ Always learn nouns with both nominative and genitive: puella, -ae (f.) = girl.</p>
+</div>
+
+<script src="site-nav.js"></script>
+</body>
+</html>

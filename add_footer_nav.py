@@ -60,6 +60,7 @@ LESSONS: list[tuple[str, str]] = [
     ("latin_religion_philosophy.html",           "Latin in Religion & Philosophy"),
     ("latin_reading_real_latin.html",            "Reading Real Latin"),
     ("latin_legacy_modern.html",                 "Latin's Legacy &mdash; Romance Languages & Modern Usage"),
+    ("latin_reader.html",                        "Pronunciation Reader"),
 ]
 
 # Idempotency sentinels

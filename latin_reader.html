@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latin Pronunciation Reader - Latin Course</title>
+    <link rel="stylesheet" href="/styles/main.css">
+    <link rel="icon" href="/favicon.png">
+</head>
+<body>
+
+<h1>🔊 Pronunciation Reader: Type It, Hear It, See Why</h1>
+
+<p>Paste or type any Latin below. The page reads it aloud and, for every word, shows the
+syllables, which ones are <strong>heavy</strong>, where the <strong>stress</strong> falls —
+and the rule that put it there. Click any word in the text to hear just that word.</p>
+
+<div class="reader-panel">
+    <label class="reader-label" for="reader-input">Textus Latīnus</label>
+    <textarea id="reader-input" class="reader-input" rows="4" lang="la" spellcheck="false"
+>Gallia est omnis dīvīsa in partēs trēs. Puella agricolam videt. Vīta brevis, ars longa. Caelum et terra.</textarea>
+
+    <div class="reader-controls">
+        <div class="reader-control">
+            <label for="reader-dialect">Pronunciation</label>
+            <select id="reader-dialect">
+                <option value="classical" selected>Classical (Cicero's Rome)</option>
+                <option value="ecclesiastical">Ecclesiastical (Church)</option>
+            </select>
+        </div>
+        <div class="reader-control">
+            <label for="reader-voice">Voice</label>
+            <select id="reader-voice"></select>
+        </div>
+        <div class="reader-control">
+            <label for="reader-rate">Speed <span id="reader-rate-value">0.90×</span></label>
+            <input type="range" id="reader-rate" min="0.5" max="1.2" step="0.05" value="0.9">
+        </div>
+        <div class="reader-buttons">
+            <button type="button" id="reader-play" class="reader-btn reader-btn-primary">▶&nbsp; Legere</button>
+            <button type="button" id="reader-stop" class="reader-btn" disabled>■&nbsp; Sistere</button>
+        </div>
+    </div>
+
+    <p id="reader-unsupported" class="reader-notice" hidden>
+        🔇 <strong>No usable voice on this device.</strong> The analysis below still works, but
+        nothing can be read aloud. Installing an Italian or Spanish language pack enables audio.
+    </p>
+
+    <p id="reader-fallback" class="reader-fallback" hidden></p>
+
+    <div id="reader-display" class="reader-display" lang="la"></div>
+    <p id="reader-summary" class="reader-summary"></p>
+</div>
+
+<h2>📋 Word Analysis</h2>
+
+<p class="reader-hint">Heavy syllables are shaded; the stressed one is underlined. Hover a
+syllable to see why it is heavy.</p>
+
+<div class="table-wrap no-audio">
+    <table class="reader-table">
+        <tr><th>Word</th><th>Syllables</th><th>Broad transcription</th><th>Why the stress falls there</th></tr>
+        <tbody id="reader-analysis"></tbody>
+    </table>
+</div>
+
+<h2>🧠 How Latin Pronunciation Works</h2>
+
+<div class="card card-success no-audio">
+    <h4>✅ Stress is completely predictable</h4>
+    <p>This is what makes Latin easier than every other language in this course. You never have
+    to look a word up, and there are no accent marks to memorise:</p>
+    <ul>
+        <li>One syllable — stress it. <em>rēx</em>, <em>nox</em>.</li>
+        <li>Two syllables — stress the <strong>penult</strong> (second-to-last), always.
+        <em>a·mō</em>, <em>vī·ta</em>.</li>
+        <li>Three or more — stress the penult <strong>if it is heavy</strong>; otherwise stress
+        the <strong>antepenult</strong> (third-from-last).</li>
+    </ul>
+    <p>A syllable is <strong>heavy</strong> if it contains a long vowel (marked with a macron),
+    or a diphthong, or is closed by a consonant. Everything else is light.</p>
+    <p><em>a·mā·re</em> — the penult <em>mā</em> has a long vowel, so it is heavy:
+    a·<strong>MĀ</strong>·re. But <em>do·mi·nus</em> — the penult <em>mi</em> is short and open,
+    so the stress retreats: <strong>DO</strong>·mi·nus.</p>
+</div>
+
+<div class="card card-warning no-audio">
+    <h4>⚠️ Two traps in the weight rule</h4>
+    <p><strong>Muta cum liquida.</strong> A stop followed by <code>l</code> or <code>r</code>
+    (<code>br</code>, <code>tr</code>, <code>cl</code>…) does <em>not</em> close the syllable —
+    both consonants move to the next one. So <em>te·ne·brae</em> has a light penult and is
+    stressed <strong>TE</strong>·ne·brae, not te·NE·brae.</p>
+    <p><strong>x and z count double.</strong> They stand for two consonants
+    (<code>x</code> = /ks/), so they always close the syllable before them:
+    <em>ex·er·ci·tus</em>, giving ex·<strong>ER</strong>·ci·tus.</p>
+    <p>Also: this page trusts the macrons in your text. A word written without them may be
+    analysed with the wrong stress, because a long vowel you did not mark looks short. The
+    summary line counts how many long words lack macrons.</p>
+</div>
+
+<div class="card card-info no-audio">
+    <h4>🏛️ Classical versus ⛪ Ecclesiastical</h4>
+    <p>Your course teaches both, and the toggle above switches the whole analysis:</p>
+    <div class="table-wrap">
+        <table>
+            <tr><th>Spelling</th><th>Classical</th><th>Ecclesiastical</th></tr>
+            <tr><td>caelum</td><td><code>/ˈkae̯.lʊm/</code></td><td><code>/ˈtʃe.lum/</code></td></tr>
+            <tr><td>Cicerō</td><td><code>/ˈkɪ.kɛ.roː/</code></td><td><code>/ˈtʃi.tʃe.ro/</code></td></tr>
+            <tr><td>gēns</td><td><code>/ˈɡeːns/</code></td><td><code>/ˈdʒens/</code></td></tr>
+            <tr><td>vīta</td><td><code>/ˈwiː.ta/</code></td><td><code>/ˈvi.ta/</code></td></tr>
+            <tr><td>nātiō</td><td><code>/ˈnaː.tɪ.oː/</code></td><td><code>/ˈna.tsi.o/</code></td></tr>
+        </table>
+    </div>
+    <p>In Classical, <code>c</code> and <code>g</code> are <em>always</em> hard, <code>v</code>
+    is <code>/w/</code>, <code>h</code> is pronounced, and vowel length is real — <em>ā</em> is
+    literally held longer than <em>a</em>. Ecclesiastical is Italianate: <code>c</code> and
+    <code>g</code> soften before <code>e</code> and <code>i</code>, <code>ae</code> flattens to
+    <code>/e/</code>, <code>gn</code> becomes <code>/ɲ/</code>, <code>ti</code> before a vowel
+    becomes <code>/tsi/</code>, and <code>h</code> falls silent — except in <em>mihi</em> and
+    <em>nihil</em>, where it is <code>/k/</code>.</p>
+</div>
+
+<div class="card card-warning no-audio">
+    <h4>🗣️ There is no Latin voice</h4>
+    <p>No operating system ships one, so a stand-in speaks and the text is quietly respelled
+    first. The page never changes; only what is handed to the speech engine does.</p>
+    <p><strong>Ecclesiastical wants an Italian voice</strong> — Italian simply <em>is</em> the
+    phonology of Church Latin, so barely anything needs changing.
+    <strong>Classical wants a Spanish voice</strong>: it has the same five pure vowels, a hard
+    <code>c</code>, and — crucially — Spanish <code>u</code> before a vowel is <code>/w/</code>,
+    which is exactly what Classical <code>v</code> is. So <em>vīta</em> is respelled
+    <em>uita</em>, and <em>quis</em> becomes <em>cuis</em> because Spanish otherwise swallows
+    the <code>u</code> in <code>qu</code>.</p>
+    <p>The notice above tells you whether the voice you have matches the pronunciation you
+    chose. A mismatched pairing still works, but it is a poorer approximation.</p>
+</div>
+
+<!-- BEGIN footer-nav (managed by add_footer_nav.py) -->
+<nav class="lesson-nav" aria-label="Lesson Navigation">
+    <a href="latin_legacy_modern.html" class="prev-lesson">&larr; Previous: Latin's Legacy &mdash; Romance Languages & Modern Usage</a>
+    <a href="index.html" class="home-link">&#127968; Course Home</a>
+</nav>
+
+<footer class="site-footer">
+    <p>&copy; 2026 All rights reserved.</p>
+    <div class="footer-links">
+        <a href="https://rays-home.netlify.app/">Ray's House of Fun</a>
+        <a href="https://rays-home.netlify.app/contact">Contact</a>
+        <a href="#" onclick="window.print(); return false;">Print Page</a>
+    </div>
+</footer>
+<!-- END footer-nav -->
+
+<script src="site-nav.js"></script>
+<script src="reader.js"></script>
+</body>
+</html>
